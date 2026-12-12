@@ -1,0 +1,21 @@
+# Compilación de Maven
+target/
+
+# IDEs
+.idea/
+*.iml
+out/
+.vscode/
+nbproject/
+nbbuild/
+nbdist/
+.classpath
+.project
+.settings/
+
+# Base de datos local (se crea sola al ejecutar; el script está en src/main/resources/db)
+*.db
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
