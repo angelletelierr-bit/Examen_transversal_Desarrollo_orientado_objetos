@@ -1,0 +1,59 @@
+.raiz {
+    -fx-background-color: #f4f7f8;
+    -fx-font-size: 13px;
+}
+
+.barra-superior {
+    -fx-background-color: #1b2b3c;
+}
+
+.titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b6b5c;
+}
+
+.formulario {
+    -fx-background-color: white;
+    -fx-border-color: #d6e2e4;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.boton-principal {
+    -fx-background-color: #1b6b5c;
+    -fx-text-fill: white;
+}
+
+.boton-peligro {
+    -fx-background-color: #b3261e;
+    -fx-text-fill: white;
+}
+
+.confirmacion {
+    -fx-background-color: #fdecea;
+    -fx-padding: 8;
+    -fx-background-radius: 4;
+}
+
+.mensaje-exito {
+    -fx-text-fill: #1b6b5c;
+}
+
+.mensaje-error {
+    -fx-text-fill: #b3261e;
+}
+
+.mensaje-info {
+    -fx-text-fill: #44546a;
+}
+
+.resumen {
+    -fx-text-fill: #44546a;
+}
